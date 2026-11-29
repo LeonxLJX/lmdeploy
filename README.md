@@ -302,3 +302,8 @@ We appreciate all contributions to LMDeploy. Please refer to [CONTRIBUTING.md](.
 # License
 
 This project is released under the [Apache 2.0 license](LICENSE).
+
+
+## License
+
+See [LICENSE](./LICENSE) for the project license.
