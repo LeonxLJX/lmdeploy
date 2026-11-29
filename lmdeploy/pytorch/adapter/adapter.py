@@ -1,4 +1,4 @@
-﻿# Copyright (c) OpenMMLab. All rights reserved.
+# Copyright (c) OpenMMLab. All rights reserved.
 
 import math
 import re
@@ -131,4 +131,3 @@ class AdapterManager:
 
     def num_adapters(self):
         return len(self.adapter_id_map)
-
