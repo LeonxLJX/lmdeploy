@@ -17,7 +17,10 @@ def get_ranks_and_scalings(target_name: str, cfgs: Iterable, device: torch.devic
             scalings.append(1)
             continue
         ranks.append(cfg.r)
-        scalings.append(float(cfg.lora_alpha / cfg.r))
+        if getattr(cfg, 'use_rslora', False):
+            scalings.append(float(cfg.lora_alpha / (cfg.r ** 0.5)))
+        else:
+            scalings.append(float(cfg.lora_alpha / cfg.r))
     ranks = torch.tensor(ranks, device=device)
     scalings = torch.tensor(scalings, device=device)
     return ranks, scalings
